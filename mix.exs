@@ -47,7 +47,7 @@ defmodule Boxart.MixProject do
 
   defp deps do
     [
-      {:libgraph, "~> 0.16.0"},
+      {:libgraph, "~> 0.16.0 or ~> 0.17.0"},
       {:makeup, "~> 1.0", optional: true},
       {:makeup_elixir, "~> 1.0", optional: true},
       {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
